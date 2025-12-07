@@ -96,6 +96,11 @@ body {
         @apply object-cover object-center;
       }
     }
+
+    .dock-minimized-glow {
+      box-shadow: 0 0 10px 2px white;
+      border-radius: 12px;
+    }
   }
 
   #window-controls {
@@ -106,7 +111,7 @@ body {
     }
 
     .minimize {
-      @apply size-3.5 rounded-full bg-[#ffc030];
+      @apply size-3.5 rounded-full bg-[#ffc030] cursor-pointer;
     }
 
     .maximize {

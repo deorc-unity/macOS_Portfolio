@@ -493,14 +493,14 @@ const navLinks = [
   const INITIAL_Z_INDEX = 1000;
   
   const WINDOW_CONFIG = {
-    finder: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-    contact: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-    resume: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-    safari: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-    photos: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-    terminal: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-    txtfile: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
-    imgfile: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null },
+    finder: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null , isMinimized: false },
+    contact: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null , isMinimized: false },
+    resume: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null , isMinimized: false },
+    safari: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null , isMinimized: false },
+    photos: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null , isMinimized: false },
+    terminal: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null , isMinimized: false },
+    txtfile: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null , isMinimized: false },
+    imgfile: { isOpen: false, zIndex: INITIAL_Z_INDEX, data: null , isMinimized: false },
   };
   
   export { INITIAL_Z_INDEX, WINDOW_CONFIG };
